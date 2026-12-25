@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode
+DerivedData/
+*.xcuserdatad/
+*.xccheckout
+*.xcscmblueprint
+*.xcworkspace/xcuserdata/
+*.moved-aside
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# SwiftPM
+.swiftpm/
+
+# Local secrets
+.env
+.env.*
