@@ -69,6 +69,17 @@ Before implementing production progression processing in Swift, obtain approval 
 model specification and complete scientific validation as required by `PRODUCT_SPEC.md`. Do not
 invent scientific rules, coefficients or claims.
 
+### Approved research references
+
+The following references are approved temporary inputs for private progression-model research.
+They are not permanent runtime knowledge-base fixtures. Citations are maintained here and in
+application credits; any retained source record must still preserve the applicable license terms.
+
+- [Dose–Response Relationships of Resistance Training in Healthy Old Adults: A Systematic Review and Meta-Analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC4656698/) — Creative Commons Attribution 4.0 International (CC BY 4.0).
+- [Equal-Volume Strength Training With Different Training Frequencies Induces Similar Muscle Hypertrophy and Strength Improvement in Trained Participants](https://pmc.ncbi.nlm.nih.gov/articles/PMC8766679/) — Creative Commons Attribution 4.0 International (CC BY 4.0).
+- [Loading Recommendations for Muscle Strength, Hypertrophy, and Local Endurance: A Re-Examination of the Repetition Continuum](https://doi.org/10.3390/sports9020032) — Creative Commons Attribution 4.0 International (CC BY 4.0).
+- [Resistance Training Load Effects on Muscle Hypertrophy and Strength Gain: Systematic Review and Network Meta-analysis](https://doi.org/10.1249/MSS.0000000000002585) — Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0).
+
 ## Full local verification
 
 ```sh

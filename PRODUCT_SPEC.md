@@ -128,5 +128,25 @@ Voice/Siri; scheduling, rotation, missed-workout handling, fixed program duratio
 ## 8. Separate research and validation gate
 The product requirements do not select an algorithm or technology stack. Before implementing the progression engine, research and obtain approval for a separate model specification covering legally reusable evidence/datasets, exercise coverage and comparable-exercise mappings, initial estimates and uncertainty, supported modality semantics, equipment rounding, fatigue/order context, near-failure assumptions, rep/rest boundaries, safe progression limits, unilateral balancing, plateau thresholds, deload/recomp rules, and robust handling of noisy observations. Define quantitative acceptance thresholds and validate against simple baselines with held-out or chronological data and synthetic scenarios. Do not claim empirical validity before evaluation. Exact thresholds, coefficients and coverage remain unresolved research decisions, not approved product rules. Target device/OS compatibility and private installation details belong to later engineering review.
 
-## 9. Approval and definition of done
+## 9. Research decisions
+
+The following decisions govern research execution and provenance. They do not, by themselves, approve progression rules, coefficients or production behavior.
+
+- **CD-01 — Primary exercise source:** Kinetic Place, which builds upon Free Exercise DB.
+- **CD-02 — Exercise media:** Exclude exercise images and videos from the initial research and data scope. Use exercise metadata and instructions only; media can be reconsidered later if product scope requires it.
+- **CD-03 — Scientific sources:** Use the approved scientific literature as temporary research inputs for developing and validating the progression model; do not treat the papers as permanent application fixtures.
+- **CD-04 — Performance datasets:** Reuse the approved performance dataset registry.
+- **CD-05 — Data acquisition:** Collect from websites, scientific repositories, publishers, APIs and GitHub.
+- **CD-06 — Source confirmation:** Select Kinetic Place as the primary exercise source before extraction. Confirm its current version and attribution requirements; its MIT license permits use without separate explicit approval.
+- **CD-07 — Schema derivation:** Use English-language Kinetic Place data only. Retain every available source field and all raw source records until later research demonstrates that a field is unnecessary; do not invent unsupported attributes.
+- **CD-08 — Exercise identity:** Treat every canonical exercise as unique. Do not merge exercise histories based on presumed similarity. Any future relationship between exercises must be an explicit, approved research mapping.
+- **CD-09 — Registry approval:** Locate approved scientific literature with documented permission for private use, along with the approved performance dataset registry. Document provenance and access requirements before using them.
+- **CD-10 — Progression model:** Keep model technology selection open. Progression state must be maintained separately per exercise and account for rapid early improvement through uncertainty/confidence and actual workout history, without imposing an unsupported fixed progression cap.
+- **CD-11 — Validation:** Assess empirical accuracy where possible, supplemented by deterministic and synthetic testing.
+- **CD-12 — Personal adaptation:** Use actual workout history to refine individual prescriptions.
+- **CD-13 — Research execution:** Perform acquisition, extraction, processing and modelling within the repository. Keep Kinetic Place data as exercise knowledge only; it must not be treated as workout performance or progression observations.
+- **CD-15 — Literature citation:** Cite temporary research literature in the README and application credits only. The literature is a modelling input, not a permanent runtime knowledge-base fixture.
+- **CD-14 — Development workflow:** Use atomic changes with specification, plan, approval, execution, verification and commit.
+
+## 10. Approval and definition of done
 This draft requires product owner approval. Release readiness requires the approved functional acceptance criteria, separate scientific validation gate, and successful testing on the intended device. No rejected scope may be silently introduced. Source: workout_app_v0.2(2).spec and subsequent product discovery interview. Where they conflict, the interview supersedes the source (notably voice, scheduling, global progression, rest assumptions, warm-ups, backup, tempo/set interventions and final confirmation). Reliability safeguards and accessibility retained from the source; exact implementation remains deferred.
