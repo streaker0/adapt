@@ -1,0 +1,58 @@
+{
+  "source": {
+    "name": "Kinetic Place exercises JSON",
+    "repository": "https://github.com/kinetic-place/exercises-json",
+    "revision": "6719ea1b1659d907abec8a0c6cfd3149cc5c6ecc",
+    "ref": "main",
+    "acquiredAt": "2026-12-25T16:43:02Z",
+    "license": "MIT",
+    "licenseFile": "raw/LICENSE",
+    "attribution": "Copyright (c) 2026 Kinetic.place; retain the MIT copyright and permission notices.",
+    "upstreamAcknowledgement": "The source README acknowledges wrkout/exercises.json as the foundational list of gym exercises."
+  },
+  "scope": {
+    "language": "English",
+    "rawDirectory": "raw/en",
+    "mediaAssetsAcquired": false,
+    "mediaMetadataRetainedWhenPresent": true,
+    "normalizationApplied": false
+  },
+  "records": {
+    "exercises": 908,
+    "guides": 814,
+    "equipment": 44,
+    "muscleGroups": 17,
+    "exercisesWithYouTubeMetadata": 906,
+    "exercisesWithoutYouTubeMetadata": 2
+  },
+  "files": [
+    {
+      "path": "raw/LICENSE",
+      "sha256": "497dedffb4292e2b74e250f159ad8d70136564d6ccf13be604642350d34538e0"
+    },
+    {
+      "path": "raw/README.md",
+      "sha256": "5c2277462ba60b5ba56d4875178121eb13d277c2a229b470c3a9cd3e3c17123c"
+    },
+    {
+      "path": "raw/en/equipment.json",
+      "sha256": "cc8211d143b1daecd7fefb07543a03f1f29bfd55f904019883929c0c5880faff"
+    },
+    {
+      "path": "raw/en/exercises.json",
+      "sha256": "5cfaa36e5f429ff7dea05ff5f240af07630a0519e258fe03bd2cfbd57f51a9ab"
+    },
+    {
+      "path": "raw/en/guides.json",
+      "sha256": "7313cbd8c060f58b5735cbaafebe3b76809a33a08757a2ee81bb28dd9fbd1124"
+    },
+    {
+      "path": "raw/en/muscle_groups.json",
+      "sha256": "67c267c3cad77df6967d2484cb97254f9b557c1b67d3d43d63726d46492d63bc"
+    },
+    {
+      "path": "raw/package.json",
+      "sha256": "67ba4231b85278edb7a81e3455175efcec9bae3b6147e56b8d1cf77d86e74161"
+    }
+  ]
+}

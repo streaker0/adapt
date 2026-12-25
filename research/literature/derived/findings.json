@@ -1,0 +1,298 @@
+{
+  "purpose": "Structured research inputs for progression-model investigation; not approved rules or coefficients",
+  "papers": [
+    {
+      "id": "borde-2015-dose-response",
+      "design": "Systematic review and meta-analysis",
+      "population": "Healthy older adults; 25 studies contributed to strength analyses and 9 to morphology analyses",
+      "interventionOrComparison": "Resistance-training variables including period, intensity, volume, repetitions, time under tension and rest",
+      "outcomes": ["muscle strength", "muscle morphology"],
+      "quantitativeFindings": [
+        "Resistance training showed a mean standardized mean difference of 1.57 for strength and 0.42 for morphology in the reported pooled analyses.",
+        "Meta-regression identified associations for strength with 50–53 weeks of training, 70–79% 1RM and 6 seconds of total time under tension.",
+        "Independent analyses reported 2 sessions per week, 2–3 sets per exercise, 7–9 repetitions per set and 4 seconds between repetitions among variables associated with larger strength effects.",
+        "Independent morphology analyses reported 50–53 weeks, 3 sessions per week, 2–3 sets, 7–9 repetitions, 51–69% 1RM, 6 seconds total time under tension and 120 seconds between sets."
+      ],
+      "limitations": [
+        "The authors reported poor overall methodological quality with mean PEDro score 4.6.",
+        "Strength analyses showed substantial heterogeneity (I² = 80%).",
+        "Interactions among training variables could not be determined.",
+        "The population was healthy older adults, so direct transfer to an intermediate-to-advanced individual is not established."
+      ],
+      "modelRelevance": "Candidate evidence for representing training-context variables and uncertainty; pooled associations must not be used directly as individual prescription coefficients."
+    },
+    {
+      "id": "hamarsland-2022-frequency",
+      "design": "Randomized 9-week whole-body resistance-training intervention",
+      "population": "Moderately resistance-trained men and women aged 25.9 ± 4.0 years; 34 randomized and 21 completed the analysis",
+      "interventionOrComparison": "Volume-equated heavy resistance training performed in 2 versus 4 weekly sessions",
+      "outcomes": ["1RM squat", "1RM hack squat", "1RM bench press", "1RM chest press", "lean mass", "vastus lateralis thickness"],
+      "quantitativeFindings": [
+        "No between-group differences were observed for muscle growth or strength when weekly volume was equated.",
+        "Relative 1RM improvements were larger in hack squat and chest press than squat and bench press in both groups; reported values included 50% versus 19% and 21% versus 14% in the 2-session group, and 63% versus 19% and 31% versus 16% in the 4-session group.",
+        "Changes in 1RM correlated across exercises, but the authors noted that exercise familiarity may explain part of the result.",
+        "Baseline 1RM was negatively correlated with change in 1RM across measured exercises (reported correlations −0.83 to −0.94; p < 0.001)."
+      ],
+      "limitations": [
+        "The final sample was small and attrition occurred during the COVID-19 pandemic.",
+        "The intervention lasted 9 weeks, limiting detection of longer-term frequency effects.",
+        "Muscle thickness was measured at one vastus-lateralis site and may not represent regional hypertrophy.",
+        "The population was moderately trained young adults, not the full target population."
+      ],
+      "modelRelevance": "Supports exercise-specific history, baseline-dependent improvement and separating frequency from volume; does not justify transferring performance between exercises."
+    },
+    {
+      "id": "schoenfeld-2021-loading",
+      "design": "Critical narrative review",
+      "population": "Resistance-training literature across healthy populations and outcomes",
+      "interventionOrComparison": "Heavy, moderate and light loading ranges traditionally associated with strength, hypertrophy and local muscular endurance",
+      "outcomes": ["maximal strength", "muscle hypertrophy", "local muscular endurance"],
+      "quantitativeFindings": [
+        "The traditional repetition-continuum framing describes approximately 1–5 repetitions at 80–100% 1RM, 8–12 repetitions at 60–80% 1RM and 15+ repetitions below 60% 1RM.",
+        "The review reports that meaningful strength gains can occur with low loads, while heavy loading remains important for maximizing 1RM-specific strength.",
+        "The review describes similar whole-muscle growth across a broad loading spectrum at or above approximately 30% 1RM when effort and other conditions are relevant.",
+        "Evidence for load-specific effects on local muscular endurance is described as equivocal."
+      ],
+      "limitations": [
+        "This is a critical narrative review rather than a single controlled experiment or individualized progression study.",
+        "The underlying evidence spans different populations, exercises, testing methods and effort conditions.",
+        "Practical implications for athletic performance and activities of daily living remain uncertain.",
+        "The review does not establish individualized load, repetition or progression coefficients."
+      ],
+      "modelRelevance": "Supports treating load and repetitions as flexible, outcome- and context-dependent variables rather than fixed zones."
+    },
+    {
+      "id": "lopez-2021-load-effects",
+      "design": "Systematic review and network meta-analysis",
+      "population": "Healthy adults; 28 studies involving 747 participants; sets performed to volitional failure",
+      "interventionOrComparison": "Low-load (>15RM), moderate-load (9–15RM) and high-load (≤8RM) resistance training",
+      "outcomes": ["muscle hypertrophy", "muscle strength"],
+      "quantitativeFindings": [
+        "No significant differences in muscle hypertrophy were found among low, moderate and high loads in the overall or high-quality subgroup analyses.",
+        "For strength, high-load versus low-load produced SMD 0.60–0.63 and moderate-load versus low-load produced SMD 0.34–0.35, both statistically significant in the reported analyses.",
+        "High-load versus moderate-load favored high load but was not statistically significant (SMD 0.26–0.28; p = 0.068).",
+        "Greater hypertrophy effects were observed in untrained participants (p = 0.033), and more sessions were associated with greater effects in participants with some training background (p = 0.031–0.045)."
+      ],
+      "limitations": [
+        "The analysis was restricted to sets performed to volitional failure, limiting generalization to other effort conditions.",
+        "Included studies varied in participants, designs, outcomes and training prescriptions.",
+        "The review did not include highly strength-trained individuals as defined by the authors.",
+        "The source reports substantial risk-of-bias concerns in many included studies.",
+        "The CC BY-NC-ND license prohibits modifying or commercial use of the source work without permission; the unchanged snapshot is retained for private research only."
+      ],
+      "modelRelevance": "Supports separating strength and hypertrophy outcomes, incorporating training status and effort context, and avoiding a universal load rule."
+    },
+    {
+      "id": "acsm-2009-progression-models",
+      "design": "Professional-society position stand",
+      "population": "Healthy adults across novice, intermediate and advanced resistance-training contexts",
+      "interventionOrComparison": "Progressive resistance training prescriptions for strength, hypertrophy, power and local muscular endurance",
+      "outcomes": ["strength", "hypertrophy", "power", "local muscular endurance"],
+      "quantitativeFindings": [
+        "The abstract recommends 8–12RM loading for novices and a periodized 1–12RM range with eventual emphasis on 1–6RM for intermediate-to-advanced strength training.",
+        "It recommends 2–10% load increases when a person performs one to two repetitions above the desired workload at a specific RM load.",
+        "The abstract recommends frequency ranges of 2–3 days per week for novices, 3–4 for intermediate trainees and 4–5 for advanced trainees.",
+        "For hypertrophy, it describes 1–12RM loading with emphasis on 6–12RM, 1–2 minutes of rest and higher-volume multiple-set programs.",
+        "For power and local muscular endurance, it describes separate load, velocity, repetition and rest ranges."
+      ],
+      "limitations": [
+        "This is a position stand rather than a participant-level dataset or individualized response model.",
+        "The abstract states that recommendations must be applied in context and depend on goals, physical capacity and training status.",
+        "The full publisher-controlled paper was not acquired; only official PubMed metadata and abstract were retained."
+      ],
+      "modelRelevance": "Historical reference for progression variables and training-status distinctions; reported ranges are research inputs, not approved Adapt coefficients or automatic rules."
+    },
+    {
+      "id": "currier-2026-overview",
+      "design": "Overview of systematic reviews updating the 2009 ACSM position stand",
+      "population": "Healthy adults aged 18 or older; eligible reviews covered resistance-training interventions lasting 6–52 weeks",
+      "interventionOrComparison": "Resistance-training prescription variables across systematic reviews of randomized trials",
+      "outcomes": ["muscle strength", "hypertrophy", "power", "endurance", "contraction velocity", "gait speed", "balance", "physical function"],
+      "quantitativeFindings": [
+        "The overview synthesized 137 systematic reviews representing more than 30,000 participants.",
+        "Compared with no exercise, resistance training improved strength, hypertrophy, power, endurance, contraction velocity, gait speed, balance and multiple physical-function outcomes.",
+        "Voluntary strength was enhanced by heavier loads (≥80% 1RM), complete range of motion, 2–3 sets, exercise placement at the beginning of sessions and at least 2 sessions per week.",
+        "Hypertrophy was enhanced by higher volume (≥10 sets per week) and eccentric overload.",
+        "Power was enhanced by moderate loads (30–70% 1RM), low-to-moderate volume (≤24 repetitions × sets), Olympic-style weightlifting and fast-concentric power training.",
+        "Momentary fatigue, equipment type, exercise complexity, set structure, time under tension, blood-flow restriction and periodization did not consistently affect outcomes across the evidence reviewed."
+      ],
+      "limitations": [
+        "The evidence base combines systematic reviews with differing populations, interventions, outcomes and underlying study quality.",
+        "The eligibility criteria focus on healthy adults and interventions lasting 6–52 weeks; they do not directly establish long-term individual progression trajectories.",
+        "The overview reports group-level evidence and does not establish individualized prescription coefficients.",
+        "The source is CC BY-NC-ND 4.0; the unchanged snapshot is retained for private, noncommercial research and must not be modified or commercially used without permission."
+      ],
+      "modelRelevance": "Updates the older position stand and supports modelling multiple viable prescription paths, training status, exercise context and uncertainty rather than a single universal progression rule."
+    },
+    {
+      "id": "grgic-2022-proximity-failure",
+      "design": "Systematic review and meta-analysis",
+      "population": "Healthy adults of any age and resistance-training experience; 15 studies measured hypertrophy",
+      "interventionOrComparison": "Momentary failure, set failure or velocity-loss thresholds compared with non-failure or other thresholds",
+      "outcomes": ["muscle hypertrophy"],
+      "quantitativeFindings": ["Set failure versus non-failure showed a trivial hypertrophy advantage (effect size 0.19, 95% CI 0.00–0.37).", "Momentary failure versus non-failure and high versus moderate velocity loss showed no statistically significant hypertrophy advantage in subgroup analyses."],
+      "limitations": ["Set-failure definitions varied across studies.", "The review does not establish an individualized proximity-to-failure prescription."],
+      "modelRelevance": "Supports representing effort proximity as a context-sensitive variable and avoiding an assumption that momentary failure is always superior."
+    },
+    {
+      "id": "helms-2020-1rm-reliability",
+      "design": "Systematic review of test–retest reliability",
+      "population": "32 studies; pooled n = 1,595 across age, sex, training-experience and exercise subgroups",
+      "interventionOrComparison": "Repeated one-repetition maximum strength assessments",
+      "outcomes": ["1RM reliability"],
+      "quantitativeFindings": ["Reported ICCs ranged from 0.64 to 0.99, with median ICC 0.97; reported CVs ranged from 0.5% to 12.1%, with median CV 4.2%."],
+      "limitations": ["Reliability estimates varied across protocols and studies.", "Reliability is measurement evidence, not evidence for a progression rule."],
+      "modelRelevance": "Supports measurement-error handling and repeated-test interpretation for exercise-specific performance history."
+    },
+    {
+      "id": "grgic-2019-advanced-techniques",
+      "design": "Systematic review",
+      "population": "30 included articles on advanced resistance-training techniques",
+      "interventionOrComparison": "Supersets, drop sets, cluster sets, eccentric loading, blood-flow restriction and other advanced methods versus traditional approaches",
+      "outcomes": ["muscle hypertrophy", "training time", "mechanical tension", "metabolic stress"],
+      "quantitativeFindings": ["The review describes possible time-efficiency or additional-stimulus benefits for several methods, but does not provide a single universally supported technique."],
+      "limitations": ["Evidence was insufficient for specific volume, effort or frequency guidelines for the advanced methods."],
+      "modelRelevance": "Candidate context labels for future research; insufficient basis for automatic technique selection or coefficients."
+    },
+    {
+      "id": "morton-2023-deloading",
+      "design": "Three-round expert Delphi consensus",
+      "population": "Strength and physique coaches; 34 completed round one, 29 round two and 21 round three",
+      "interventionOrComparison": "Design and integration principles for deloading",
+      "outcomes": ["consensus design principles", "fatigue management"],
+      "quantitativeFindings": ["The final round produced consensus-based design principles and a definition of deloading as reduced training stress intended to mitigate fatigue, promote recovery and improve preparedness."],
+      "limitations": ["Expert consensus is not a controlled longitudinal performance dataset.", "The study does not establish individualized deload timing or magnitude."],
+      "modelRelevance": "Supports recording recovery and fatigue-management context separately from exercise knowledge."
+    },
+    {
+      "id": "michal-2022-autoregulation",
+      "design": "Systematic review and meta-analysis",
+      "population": "Resistance-trained individuals; 15 studies, six on load autoregulation and nine on volume autoregulation",
+      "interventionOrComparison": "RIR/RPE- or velocity-based autoregulation versus standardized loading; velocity-loss thresholds",
+      "outcomes": ["1RM strength", "cross-sectional-area hypertrophy"],
+      "quantitativeFindings": ["Autoregulated and standardized load prescription had similar 1RM improvements (MD 2.07 kg, 95% CI −0.32 to 4.46).", "Thresholds ≤25% velocity loss favored strength, while thresholds >20–25% favored hypertrophy in reported comparisons."],
+      "limitations": ["Included protocols and thresholds were heterogeneous.", "Group-level effects do not determine an individual’s optimal threshold."],
+      "modelRelevance": "Supports separating load autoregulation from volume/fatigue autoregulation and tracking outcome-specific trade-offs."
+    },
+    {
+      "id": "jukic-2024-dose-response",
+      "design": "Series of meta-regressions",
+      "population": "Resistance-training studies examining estimated proximity to failure, strength gain and hypertrophy",
+      "interventionOrComparison": "Estimated repetitions in reserve/proximity to failure and training outcomes",
+      "outcomes": ["strength gain", "muscle hypertrophy"],
+      "quantitativeFindings": ["The accepted manuscript was retained for later extraction of its reported meta-regression estimates; no coefficient is promoted into the product model."],
+      "limitations": ["The captured accepted manuscript’s licence was not stated in its PDF metadata.", "Meta-regression findings remain group-level research evidence."],
+      "modelRelevance": "Relevant to the planned proximity-to-failure evidence review, pending full structured extraction and licence review."
+    },
+    {
+      "id": "helms-2020-body-recomposition",
+      "design": "Research reference; Crossref metadata snapshot only",
+      "population": "Trained individuals, as indicated by the title and publisher metadata",
+      "interventionOrComparison": "Body recomposition and concurrent muscle gain/fat loss",
+      "outcomes": ["lean mass", "fat mass"],
+      "quantitativeFindings": [],
+      "limitations": ["Only Crossref metadata was acquired; the publisher-controlled full text was not acquired.", "No findings should be inferred from the title alone."],
+      "modelRelevance": "Flags energy-balance and body-composition context for later research, without supporting a rule."
+    },
+    {
+      "id": "kiely-2017-periodization",
+      "design": "Systematic review and meta-analysis; PubMed metadata and abstract snapshot",
+      "population": "Resistance-training participants in volume-equated programs",
+      "interventionOrComparison": "Periodized versus non-periodized strength-training programs",
+      "outcomes": ["strength", "muscle hypertrophy"],
+      "quantitativeFindings": [],
+      "limitations": ["Only PubMed metadata and abstract were acquired; full text is publisher-controlled.", "The abstract snapshot is insufficient for extracting participant-level progression parameters."],
+      "modelRelevance": "Supports retaining periodization as a research variable pending full-text review."
+    },
+    {
+      "id": "grgic-2024-recovery",
+      "design": "Research reference; PubMed metadata and abstract snapshot",
+      "population": "Resistance-training microcycle programming contexts",
+      "interventionOrComparison": "Recovery considerations in microcycle construction",
+      "outcomes": ["recovery", "training adaptation"],
+      "quantitativeFindings": [],
+      "limitations": ["Only PubMed metadata and abstract were acquired; no full-text extraction was performed."],
+      "modelRelevance": "Supports retaining recovery scheduling as a research dimension without defining a recovery algorithm."
+    },
+    {
+      "id": "refalo-2022-proximity-failure",
+      "design": "Scoping review",
+      "population": "Resistance-training studies examining proximity-to-failure",
+      "interventionOrComparison": "Distance from task failure and effects on hypertrophy, fatigue, damage and discomfort",
+      "outcomes": ["muscle hypertrophy", "neuromuscular fatigue", "muscle damage", "perceived discomfort"],
+      "quantitativeFindings": [],
+      "limitations": ["Only PubMed metadata and abstract were acquired; full-text extraction was not performed."],
+      "modelRelevance": "Supports treating effort proximity as a multi-outcome trade-off rather than a single hypertrophy target."
+    },
+    {
+      "id": "kikuchi-2018-calisthenic",
+      "design": "Training intervention; PubMed metadata and abstract snapshot",
+      "population": "Participants undergoing progressive push-up training",
+      "interventionOrComparison": "Progressive calisthenic push-up training",
+      "outcomes": ["muscle strength", "muscle thickness"],
+      "quantitativeFindings": [],
+      "limitations": ["Only PubMed metadata and abstract were acquired; exact protocol extraction awaits full text."],
+      "modelRelevance": "Candidate evidence for bodyweight exercise progression and exercise-specific history; not transferable as a universal rule."
+    },
+    {
+      "id": "mohammadi-2019-elastic-resistance",
+      "design": "Systematic review and meta-analysis; PubMed metadata and abstract snapshot",
+      "population": "Participants in studies comparing elastic and conventional resistance",
+      "interventionOrComparison": "Elastic resistance versus conventional resistance training",
+      "outcomes": ["muscular strength"],
+      "quantitativeFindings": [],
+      "limitations": ["Only PubMed metadata and abstract were acquired; full-text effect estimates were not extracted."],
+      "modelRelevance": "Supports equipment/modality as an exercise-context field and cautions against assuming equipment equivalence without validation."
+    },
+    {
+      "id": "morton-2021-autoregulation-review",
+      "design": "Systematic review; Europe PMC metadata snapshot",
+      "population": "Resistance-training interventions assessing maximal strength",
+      "interventionOrComparison": "Subjective and objective autoregulation of intensity and volume",
+      "outcomes": ["maximal strength"],
+      "quantitativeFindings": [],
+      "limitations": ["The retained Europe PMC record contains metadata without a full-text snapshot; findings require later full-text extraction."],
+      "modelRelevance": "Relevant to autoregulated prescription evidence, but not sufficient for a prescription rule."
+    },
+    {
+      "id": "grgic-2021-repetitions-failure",
+      "design": "Scoping review and exploratory meta-analysis; Europe PMC metadata snapshot",
+      "population": "Resistance-exercise studies estimating repetitions remaining before task failure",
+      "interventionOrComparison": "Predicted versus achieved repetitions to failure",
+      "outcomes": ["prediction accuracy", "repetitions to failure"],
+      "quantitativeFindings": [],
+      "limitations": ["The retained Europe PMC record contains metadata without a full-text snapshot; findings require later full-text extraction."],
+      "modelRelevance": "Relevant to uncertainty bounds around subjective effort estimates."
+    },
+    {
+      "id": "heileson-2022-energy-deficiency",
+      "design": "Meta-analysis and meta-regression; Europe PMC metadata snapshot",
+      "population": "Resistance-trained or training-study participants under energy-deficient conditions",
+      "interventionOrComparison": "Energy deficiency versus non-deficient or comparator conditions",
+      "outcomes": ["lean mass", "strength"],
+      "quantitativeFindings": [],
+      "limitations": ["The retained Europe PMC record contains metadata without a full-text snapshot; findings require later full-text extraction."],
+      "modelRelevance": "Flags energy availability as a context variable for personal adaptation and uncertainty."
+    },
+    {
+      "id": "carter-2024-1rm-equations",
+      "design": "Cross-validation study; Europe PMC metadata snapshot",
+      "population": "Bench-press and leg-extension testing contexts",
+      "interventionOrComparison": "Equations estimating 1RM from repetitions to failure",
+      "outcomes": ["1RM estimation accuracy"],
+      "quantitativeFindings": [],
+      "limitations": ["The retained Europe PMC record contains metadata without a full-text snapshot; equations and validation errors were not extracted."],
+      "modelRelevance": "Relevant to performance-observation uncertainty; no estimation equation is adopted."
+    },
+    {
+      "id": "oranchuk-2019-isometric-training",
+      "design": "Systematic review; Europe PMC metadata snapshot",
+      "population": "Participants in long-term isometric-training studies",
+      "interventionOrComparison": "Isometric training varying muscle length, intensity and intent",
+      "outcomes": ["strength adaptation", "long-term training adaptation"],
+      "quantitativeFindings": [],
+      "limitations": ["The retained Europe PMC record contains metadata without a full-text snapshot; detailed estimates were not extracted."],
+      "modelRelevance": "Supports retaining contraction mode and muscle-length context in future exercise-specific evidence mapping."
+    }
+  ]
+}

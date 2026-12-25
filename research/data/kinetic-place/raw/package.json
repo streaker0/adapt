@@ -1,0 +1,29 @@
+{
+  "name": "@kinetic-place/exercises-json",
+  "version": "0.3.0",
+  "type": "module",
+  "description": "908 structured fitness exercises with step-by-step guides and YouTube videos, in English and Spanish. MIT licensed.",
+  "main": "en/exercises.json",
+  "files": [
+    "en",
+    "es"
+  ],
+  "keywords": [
+    "exercise",
+    "fitness",
+    "workout",
+    "exercise-database",
+    "fitness-api",
+    "youtube"
+  ],
+  "homepage": "https://kinetic.place",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kinetic-place/exercises-json.git"
+  },
+  "author": "Kinetic.place",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  }
+}
